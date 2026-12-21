@@ -1,7 +1,7 @@
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-app.MapGet("/", () => "Hello from Azure Zero-Cost .NET CI/CD Demo!");
+app.MapGet("/", () => "Hello from Azure Zero-Cost .NET CI/CD Demo! (v2 - Automated CI/CD Verified)");
 
 app.MapGet("/health", () => Results.Ok(new { status = "Healthy", timestamp = DateTime.UtcNow }));
 
